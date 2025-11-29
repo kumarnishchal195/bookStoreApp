@@ -1,0 +1,82 @@
+[
+    {
+        "id":1,
+        "name":"story Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":0,
+        "category":"Free",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":2,
+        "name":"Comedy Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":20,
+        "category":"Entertainment",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":3,
+        "name":"Sports Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":50,
+        "category":"sports",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":4,
+        "name":"Horror Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":80,
+        "category":"horror",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":5,
+        "name":"Motivational Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":90,
+        "category":"motivation",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":6,
+        "name":"story Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":0,
+        "category":"Free",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":7,
+        "name":"story Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":0,
+        "category":"Free",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":8,
+        "name":"story Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":0,
+        "category":"Free",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+
+     {
+        "id":9,
+        "name":"story Book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+        "price":0,
+        "category":"Free",
+        "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740&q=80"
+    }
+]
